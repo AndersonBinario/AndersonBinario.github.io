@@ -25,6 +25,10 @@
         }
       }
     });
+    document.querySelectorAll('[data-i18n-src]').forEach(function (el) {
+      var key = el.getAttribute('data-i18n-src');
+      if (strings[key] !== undefined) el.src = strings[key];
+    });
   }
 
   function applyLang(lang) {

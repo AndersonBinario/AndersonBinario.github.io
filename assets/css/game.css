@@ -98,6 +98,7 @@ body.game-sliderbomb {
 
 .screenshot-item img {
   width: 100%;
+  height: auto;
   aspect-ratio: 9 / 16;
   object-fit: cover;
   display: block;

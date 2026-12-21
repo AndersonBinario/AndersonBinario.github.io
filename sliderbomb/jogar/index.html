@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get SliderBomb</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Download SliderBomb, the sliding block puzzle with bombs, on Google Play or the App Store.">
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://www.binario.dev.br/sliderbomb/jogar/">
+  <meta property="og:title"       content="SliderBomb — Sliding Block Puzzle">
+  <meta property="og:description" content="Slide blocks, place bombs and clear the way. No timers, no lives. Free on Android and iPhone.">
+  <meta property="og:image"       content="https://www.binario.dev.br/assets/img/sliderbomb/og.png">
+  <link rel="canonical" href="https://www.binario.dev.br/sliderbomb/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/game.css">
+  <style>
+    .get { min-height: 100vh; display: flex; align-items: center; text-align: center; }
+    .get .container { display: flex; flex-direction: column; align-items: center; gap: var(--sp-4); }
+    .get-icon { border-radius: 22%; }
+    .get .game-hero-ctas { justify-content: center; }
+    .get-qr { background: #fff; padding: 8px; border-radius: 12px; width: 180px; height: 180px; }
+    .get-note { color: var(--text-muted, #9aa4b2); font-size: 14px; }
+    #desk { margin-top: var(--sp-4); }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="game-sliderbomb">
+  <main class="get">
+    <div class="container">
+      <img src="/assets/img/sliderbomb/icon.png" alt="SliderBomb" class="get-icon" width="112" height="112">
+      <h1 class="game-hero-title">SliderBomb</h1>
+      <p class="game-hero-tagline" id="msg">Slide, blast, solve.</p>
+      <div class="game-hero-ctas">
+        <a id="play" class="btn btn-game" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb" rel="noopener">Google Play</a>
+        <a id="apple" class="btn btn-game-outline" href="https://apps.apple.com/app/id6822093176" rel="noopener">App Store</a>
+      </div>
+      <p class="get-note" id="inapp" hidden></p>
+      <div id="desk" hidden>
+        <img class="get-qr" src="/assets/img/sliderbomb/qr-jogar.svg" alt="QR code" width="180" height="180">
+        <p class="get-note" id="qrnote">Scan with your phone.</p>
+      </div>
+      <p class="get-note"><a href="/sliderbomb/" id="more">More about the game</a></p>
+    </div>
+  </main>
+  <script>
+  (function () {
+    // Ligar ao App Store Connect: o provider token (pt) só existe na conta do dono.
+    var APPLE = 'https://apps.apple.com/app/apple-store/id6822093176';
+    var APPLE_PT = '';
+    var raw = new URLSearchParams(location.search).get('c') || 'site';
+    var c = raw.replace(/[^a-z0-9_-]/gi, '').slice(0, 40) || 'site';
+    c = c.slice(0, 30); // limite do ct da Apple
+    var ref = 'utm_source=' + c + '&utm_medium=link&utm_campaign=jogar';
+    var play = 'https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb&referrer=' + encodeURIComponent(ref);
+    var apple = APPLE + (APPLE.indexOf('?') < 0 ? '?' : '&') + 'ct=' + c + (APPLE_PT ? '&pt=' + APPLE_PT : '') + '&mt=8';
+    document.getElementById('play').href = play;
+    document.getElementById('apple').href = apple;
+
+    var pt = /^pt/i.test(navigator.language || '');
+    if (pt) {
+      document.documentElement.lang = 'pt-BR';
+      document.getElementById('msg').textContent = 'Deslize, exploda, resolva.';
+      document.getElementById('qrnote').textContent = 'Aponte a câmera do celular.';
+      document.getElementById('more').textContent = 'Saiba mais sobre o jogo';
+    }
+
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var android = /Android/i.test(ua);
+    // Navegador de app (TikTok, Instagram) pode bloquear o salto automático: os botões ficam como saída.
+    if (/Instagram|FBAN|FBAV|TikTok|musical_ly|BytedanceWebview/i.test(ua)) {
+      var tip = document.getElementById('inapp');
+      tip.textContent = pt ? 'Se a loja não abrir, toque em ⋯ e escolha "Abrir no navegador".'
+                           : 'If the store does not open, tap ⋯ and choose "Open in browser".';
+      tip.hidden = false;
+    }
+    if (android) location.replace(play);
+    else if (ios) location.replace(apple);
+    else document.getElementById('desk').hidden = false;
+  })();
+  </script>
+</body>
+</html>
