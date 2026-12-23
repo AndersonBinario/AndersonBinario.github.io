@@ -1,180 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Infectors 3volution — Cell Strategy Game | Android &amp; iOS</title>
-  <meta name="description" content="Command a microscopic army in real-time battles. Infect, evolve with DNA points and master special skills to dominate the enemy. Free on Android and iOS.">
-
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://www.binario.dev.br/infectors3/">
-  <meta property="og:title"       content="Infectors 3volution — Cell Strategy Game">
-  <meta property="og:description" content="Command a microscopic army in real-time battles. Infect, evolve and dominate.">
-  <meta property="og:image"       content="https://www.binario.dev.br/assets/img/infectors3/og.png">
-  <link rel="canonical" href="https://www.binario.dev.br/infectors3/">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="stylesheet" href="/assets/css/game.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infectors 3volution | Cell strategy for Android and iPhone</title>
+<meta name="description" content="Infect neutral cells, evolve your army and take the map before your rivals. A real-time strategy game by Nuclear². Free on Android and iPhone.">
+<link rel="canonical" href="https://www.binario.dev.br/infectors3/">
+<link rel="alternate" hreflang="en" href="https://www.binario.dev.br/infectors3/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/infectors3/">
+<link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/infectors3/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuclear²">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.binario.dev.br/infectors3/">
+<meta property="og:title" content="Infectors 3volution | Cell strategy for Android and iPhone">
+<meta property="og:description" content="Infect neutral cells, evolve your army and take the map before your rivals. A real-time strategy game by Nuclear². Free on Android and iPhone.">
+<meta property="og:image" content="https://www.binario.dev.br/assets/img/og/infectors3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infectors 3volution | Cell strategy for Android and iPhone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eab8f2">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/tilt-warp.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.binario.dev.br/#org", "name": "Nuclear²", "alternateName": "Nuclear2", "url": "https://www.binario.dev.br/", "logo": "https://www.binario.dev.br/assets/img/apple-touch-icon.png", "founder": {"@type": "Person", "name": "Anderson Binário", "sameAs": ["https://github.com/AndersonBinario", "https://www.linkedin.com/in/andersonperes/"]}, "sameAs": ["https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"]}, {"@type": ["VideoGame", "MobileApplication"], "name": "Infectors 3volution", "url": "https://www.binario.dev.br/infectors3/", "description": "Infect neutral cells, evolve your army and take the map before your rivals. A real-time strategy game by Nuclear². Free on Android and iPhone.", "image": "https://www.binario.dev.br/assets/img/infectors3/icon.png", "screenshot": ["https://www.binario.dev.br/assets/img/infectors3/three-way.webp", "https://www.binario.dev.br/assets/img/infectors3/chain.webp", "https://www.binario.dev.br/assets/img/infectors3/victory.webp"], "operatingSystem": "Android, iOS", "applicationCategory": "GameApplication", "genre": "Strategy", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": {"@id": "https://www.binario.dev.br/#org"}, "sameAs": ["https://play.google.com/store/apps/details?id=com.nuclear2.infectors3", "https://apps.apple.com/app/id6761837090"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nuclear²", "item": "https://www.binario.dev.br/"}, {"@type": "ListItem", "position": 2, "name": "Infectors 3volution", "item": "https://www.binario.dev.br/infectors3/"}]}]}</script>
 </head>
-<body class="game-infectors3">
-
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a href="/" class="nav-back">← <span data-i18n="nav.back">Games</span></a>
-      <div class="nav-links" id="nav-links">
-        <a href="/#games"   data-i18n="nav.games">Games</a>
-        <a href="/#about"   data-i18n="nav.about">About</a>
-        <a href="/#contact" data-i18n="nav.contact">Contact</a>
-        <div class="lang-toggle">
-          <button data-lang-btn="en">EN</button>
-          <button data-lang-btn="pt-br">PT</button>
-        </div>
-      </div>
-      <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
-    <section class="game-hero">
-      <div class="container">
-        <img src="/assets/img/infectors3/icon.png"
-             alt="Infectors 3volution"
-             class="game-hero-icon"
-             width="100" height="100"
-             onerror="this.style.display='none'">
-        <h1 class="game-hero-title" data-i18n="game.infectors3.name">Infectors 3volution</h1>
-        <p class="game-hero-tagline"  data-i18n="game.infectors3.hero.tagline">Cell strategy: infect, evolve and dominate.</p>
-        <p class="game-hero-subtitle" data-i18n="game.infectors3.hero.subtitle">Command a microscopic army in real-time battles of total domination. Be the last team standing.</p>
-        <div class="game-hero-ctas">
-          <a href="https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game"
-             data-i18n="game.infectors3.download.android">Download on Google Play</a>
-          <a href="https://apps.apple.com/us/app/infectors-3volution/id6761837090"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game-outline"
-             data-i18n="game.infectors3.download.ios">Download on App Store</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="screenshots">
-      <div class="container">
-        <h2 class="section-title" data-i18n="game.screenshots">Screenshots</h2>
-        <div class="screenshots-grid">
-          <div class="screenshot-item">
-            <img src="/assets/img/infectors3/screenshot-1.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.infectors3.s1.caption">Real-time cell combat</p>
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/infectors3/screenshot-2.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.infectors3.s2.caption">DNA evolution system</p>
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/infectors3/screenshot-3.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.infectors3.s3.caption">Special skills</p>
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/infectors3/screenshot-4.png" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.style.display='none'">
-            <p class="screenshot-caption" data-i18n="game.infectors3.s4.caption">Hundreds of stages</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="features">
-      <div class="container">
-
-        <div class="feature-block">
-          <div class="feature-text">
-            <div class="feature-icon">⚔️</div>
-            <h2 class="feature-title" data-i18n="game.infectors3.f1.title">Real-Time Strategy</h2>
-            <p class="feature-desc"  data-i18n="game.infectors3.f1.desc">Select cells, pick your targets, and strike at the right moment. Dominate neutral cells to grow and neutralize enemies before they reach you.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/infectors3/feature-1.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block reverse">
-          <div class="feature-text">
-            <div class="feature-icon">🧬</div>
-            <h2 class="feature-title" data-i18n="game.infectors3.f2.title">Evolve Your Army</h2>
-            <p class="feature-desc"  data-i18n="game.infectors3.f2.desc">Distribute DNA points across four attributes: Attack, Defense, Regeneration, and Speed. Each path shapes your playstyle and unlocks devastating combinations.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/infectors3/feature-2.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block">
-          <div class="feature-text">
-            <div class="feature-icon">⚡</div>
-            <h2 class="feature-title" data-i18n="game.infectors3.f3.title">Special Skills</h2>
-            <p class="feature-desc"  data-i18n="game.infectors3.f3.desc">Unlock and master unique powers in the Lab: Explosion, Sacrifice, Growth, Battery, Hibernation, Fast Area, Slow Area. Use them at the right moment to turn impossible matches around.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/infectors3/feature-3.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block reverse">
-          <div class="feature-text">
-            <div class="feature-icon">🔬</div>
-            <h2 class="feature-title" data-i18n="game.infectors3.f4.title">Hundreds of Stages</h2>
-            <p class="feature-desc"  data-i18n="game.infectors3.f4.desc">Maps with unique layouts — circular, star, diamond, pinwheel, border and more — guarantee variety and new challenges every stage.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/infectors3/feature-4.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="game-cta">
-      <div class="container">
-        <h2 class="game-cta-title" data-i18n="game.infectors3.cta">Ready to infect?</h2>
-        <div class="game-cta-buttons">
-          <a href="https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game"
-             data-i18n="game.infectors3.download.android">Download on Google Play</a>
-          <a href="https://apps.apple.com/us/app/infectors-3volution/id6761837090"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game-outline"
-             data-i18n="game.infectors3.download.ios">Download on App Store</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-privacy">
-        <a href="/infectors3/privacy" data-i18n="footer.privacy.infectors3">Infectors 3volution — Privacy</a>
-        <a href="/squaremaze/privacy" data-i18n="footer.privacy.squaremaze">Square Maze — Privacy</a>
-        <a href="/maze/privacy"       data-i18n="footer.privacy.maze">Maze — Privacy</a>
-      </div>
-      <div class="lang-toggle">
-        <button data-lang-btn="en">EN</button>
-        <button data-lang-btn="pt-br">PT</button>
-      </div>
-      <p class="footer-copy" data-i18n="footer.copyright">© 2026 Anderson Binário. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="/assets/js/i18n.js"></script>
-  <script src="/assets/js/main.js"></script>
+<body class="t-infectors3">
+<a class="skip" href="#main">Skip to content</a>
+<div class="lang-bar" id="lang-bar" lang="pt-BR" hidden><div class="w"><span>Este site também está em português.</span><a href="/pt-br/infectors3/">Ver em português</a><button type="button">Fechar</button></div></div>
+<nav class="nav"><div class="w"><a class="logo" href="/">Nuclear²</a><a href="/#games">Games</a><a href="/moonbound-village/">Devlog</a><a href="/#studio">Studio</a><a href="/pt-br/infectors3/" lang="pt-BR" hreflang="pt-BR">Português</a></div></nav>
+<main id="main">
+<section class="hero"><div class="w"><div>
+<h1>Infectors 3volution</h1>
+<p>Real-time strategy with cells. Infect the neutral ones, evolve your own and be the last team standing.</p>
+<ul class="facts"><li><b>3</b> rivals at most</li><li><b>8</b> languages</li></ul>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.infectors3&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6761837090">Download on the App Store</a></div>
+</div><div class="stage"><img class="framed" src="/assets/img/infectors3/three-way.webp" width="540" height="1109" alt="Red, purple and blue cells fighting for the map" fetchpriority="high"></div></div></section>
+<section class="how"><div class="w">
+<section><h2>Choose the target, choose the moment</h2><p>Pick your cells and send the attack. Neutral cells make you grow, and rivals want the same ones.</p></section>
+<section><h2>Evolve your army</h2><p>Spend DNA on attack, defense, regeneration and speed. Each path changes the way you play.</p></section>
+<section><h2>Powers from the Lab</h2><p>Explosion, Sacrifice, Growth, Block, Battery, Hibernation, Speed boost area and Slow area. Used at the right time, one of them turns a match around.</p></section>
+<section><h2>Rivals that evolve</h2><p>They get smarter with every chapter: they attack in groups, defend cells under pressure and use powers against you.</p></section>
+</div></section>
+<section class="shots"><div class="w"><h2>Screenshots</h2></div>
+<ul class="strip" tabindex="0" aria-label="Screenshots">
+<li><img src="/assets/img/infectors3/three-way.webp" width="540" height="1109" alt="A three-way battle" loading="lazy"><span>A three-way battle</span></li>
+<li><img src="/assets/img/infectors3/chain.webp" width="540" height="1109" alt="First steps: infect the enemy&#x27;s cells" loading="lazy"><span>First steps: infect the enemy's cells</span></li>
+<li><img src="/assets/img/infectors3/victory.webp" width="540" height="1109" alt="Three stars and the rewards" loading="lazy"><span>Three stars and the rewards</span></li>
+</ul><div class="w"></div></section>
+<section class="last"><div class="w"><h2>Ready to infect?</h2><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.infectors3&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6761837090">Download on the App Store</a></div></div></section>
+</main>
+<footer class="foot"><div class="w"><p>© 2026 Nuclear², by Anderson Binário</p><span>Privacy:</span><a href="/sliderbomb/privacy">SliderBomb</a><a href="/infectors3/privacy">Infectors 3volution</a><a href="/squaremaze/privacy">Square Maze</a></div></footer>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

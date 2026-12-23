@@ -1,23 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.binario.dev.br/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/"/>
   </url>
   <url>
-    <loc>https://www.binario.dev.br/infectors3/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.binario.dev.br/squaremaze/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.binario.dev.br/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/"/>
   </url>
   <url>
     <loc>https://www.binario.dev.br/sliderbomb/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/sliderbomb/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/sliderbomb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/sliderbomb/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/pt-br/sliderbomb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/sliderbomb/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/sliderbomb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/sliderbomb/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/infectors3/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/infectors3/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/infectors3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/infectors3/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/pt-br/infectors3/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/infectors3/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/infectors3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/infectors3/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/squaremaze/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/squaremaze/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/squaremaze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/squaremaze/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/pt-br/squaremaze/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/squaremaze/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/squaremaze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/squaremaze/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/moonbound-village/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/moonbound-village/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/moonbound-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/moonbound-village/"/>
+  </url>
+  <url>
+    <loc>https://www.binario.dev.br/pt-br/moonbound-village/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.binario.dev.br/moonbound-village/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/moonbound-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/moonbound-village/"/>
   </url>
 </urlset>

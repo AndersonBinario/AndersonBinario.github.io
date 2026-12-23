@@ -1,0 +1,529 @@
+{
+ "ui": {
+  "games": {
+   "en": "Games",
+   "pt": "Jogos"
+  },
+  "devlog": {
+   "en": "Devlog",
+   "pt": "Diário"
+  },
+  "studio": {
+   "en": "Studio",
+   "pt": "Estúdio"
+  },
+  "name": {
+   "en": "English",
+   "pt": "Português"
+  },
+  "by": {
+   "en": "by",
+   "pt": "por"
+  },
+  "privacy": {
+   "en": "Privacy",
+   "pt": "Privacidade"
+  },
+  "skip": {
+   "en": "Skip to content",
+   "pt": "Pular para o conteúdo"
+  },
+  "play": {
+   "en": "Get it on Google Play",
+   "pt": "Baixar no Google Play"
+  },
+  "apple": {
+   "en": "Download on the App Store",
+   "pt": "Baixar na App Store"
+  },
+  "ios_soon": {
+   "en": "iOS coming soon",
+   "pt": "iOS em breve"
+  },
+  "about_game": {
+   "en": "More about",
+   "pt": "Saiba mais sobre o"
+  },
+  "shots": {
+   "en": "Screenshots",
+   "pt": "Capturas de tela"
+  }
+ },
+ "home": {
+  "h1": {
+   "en": "Nuclear²: indie mobile games",
+   "pt": "Nuclear²: jogos independentes para celular"
+  },
+  "meta": {
+   "color": "#0c2a5c",
+   "title": {
+    "en": "Nuclear² | Indie mobile games by Anderson Binário",
+    "pt": "Nuclear² | Jogos independentes de Anderson Binário"
+   },
+   "description": {
+    "en": "Games by Nuclear², an independent studio from Brazil: SliderBomb, Infectors 3volution, Square Maze and Moonbound Village, now in development.",
+    "pt": "Os jogos da Nuclear², estúdio independente do Brasil: SliderBomb, Infectors 3volution, Square Maze e Moonbound Village, em desenvolvimento."
+   }
+  },
+  "studio": {
+   "title": {
+    "en": "An independent studio from Brazil",
+    "pt": "Um estúdio independente do Brasil"
+   },
+   "text": {
+    "en": "Nuclear² is Anderson Binário's studio. The games here are simple to learn and hard to master.",
+    "pt": "A Nuclear² é o estúdio de Anderson Binário. Aqui os jogos são simples de aprender e difíceis de dominar."
+   }
+  }
+ },
+ "games": {
+  "sliderbomb": {
+   "name": "SliderBomb",
+   "play": "com.nuclear2.sliderbomb",
+   "apple": "6822093176",
+   "genre": {
+    "en": "Puzzle",
+    "pt": "Quebra-cabeça"
+   },
+   "meta": {
+    "color": "#0c2a5c",
+    "title": {
+     "en": "SliderBomb | Bomb and block puzzle for Android and iPhone",
+     "pt": "SliderBomb | Quebra-cabeça de bombas para Android e iPhone"
+    },
+    "description": {
+     "en": "Place the bomb, launch the block and make it stop in the right spot. A pure logic puzzle by Nuclear² with 11,540 levels, no timer and no lives. Free.",
+     "pt": "Ponha a bomba, arremesse o bloco e faça-o parar no lugar certo. Um quebra-cabeça de lógica da Nuclear² com 11.540 fases, sem tempo e sem vidas. Grátis."
+    }
+   },
+   "lead": {
+    "en": "You don't move the block: you place the bomb. The blast launches it, and the challenge is making every block stop in the right spot.",
+    "pt": "Você não move o bloco: põe a bomba. A explosão arremessa, e o desafio é fazer cada bloco parar no lugar certo."
+   },
+   "facts": [
+    [
+     {
+      "en": "11,540",
+      "pt": "11.540"
+     },
+     {
+      "en": "levels",
+      "pt": "fases"
+     }
+    ],
+    [
+     "3",
+     {
+      "en": "challenges a day",
+      "pt": "desafios por dia"
+     }
+    ],
+    [
+     "",
+     {
+      "en": "Plays offline",
+      "pt": "Joga sem internet"
+     }
+    ]
+   ],
+   "stage": {
+    "phone": true,
+    "src": {
+     "en": "sliderbomb/prints/en/01-explosao.webp",
+     "pt": "sliderbomb/prints/pt/01-explosao.webp"
+    },
+    "alt": {
+     "en": "SliderBomb level 194, with a bomb going off and throwing two blocks",
+     "pt": "Fase 194 do SliderBomb, com uma bomba explodindo e arremessando dois blocos"
+    }
+   },
+   "features": [
+    {
+     "title": {
+      "en": "The bomb's strength is the distance",
+      "pt": "A força da bomba é a distância"
+     },
+     "text": {
+      "en": "The blast forms a cross. A strength 2 bomb reaches two squares and throws the block up to two squares. What you see on screen is what will happen.",
+      "pt": "A explosão forma uma cruz. Uma bomba de força 2 alcança duas casas e arremessa o bloco por até duas casas. O que aparece na tela é o que vai acontecer."
+     }
+    },
+    {
+     "title": {
+      "en": "Walls help, holes don't",
+      "pt": "Muro ajuda, buraco atrapalha"
+     },
+     "text": {
+      "en": "A block stops when it hits a wall or another block. It flies over holes, and only falls if it runs out of strength right on top of one.",
+      "pt": "O bloco para quando bate num muro ou em outro bloco. Ele passa voando por cima dos buracos e só cai se a força acabar bem em cima de um."
+     }
+    },
+    {
+     "title": {
+      "en": "One new thing at a time",
+      "pt": "Uma novidade de cada vez"
+     },
+     "text": {
+      "en": "Ice, conveyors, springs, teleports, doors and buttons. Each one arrives with a guided demo before the levels start to play with it.",
+      "pt": "Gelo, esteiras, molas, teleportes, portas e botões. Cada um chega com uma demonstração guiada antes de as fases brincarem com ele."
+     }
+    },
+    {
+     "title": {
+      "en": "No timer, no lives",
+      "pt": "Sem tempo e sem vidas"
+     },
+     "text": {
+      "en": "Undo as many times as you like and play without an account. Getting it wrong is part of working it out.",
+      "pt": "Desfaça quantas vezes quiser e jogue sem criar conta. Errar faz parte de descobrir a solução."
+     }
+    }
+   ],
+   "shots": {
+    "en": [
+     {
+      "src": "sliderbomb/prints/en/01-explosao.webp",
+      "alt": "A bomb goes off and throws two blocks"
+     },
+     {
+      "src": "sliderbomb/prints/en/04-variados.webp",
+      "alt": "Ice, conveyors and holes on the same board"
+     },
+     {
+      "src": "sliderbomb/prints/en/05-bombas-do-mapa.webp",
+      "alt": "Bombs that are already on the map"
+     },
+     {
+      "src": "sliderbomb/prints/en/03-demo.webp",
+      "alt": "A guided demo introduces ice"
+     },
+     {
+      "src": "sliderbomb/prints/en/02-vitoria.webp",
+      "alt": "A perfect win, in the fewest moves"
+     },
+     {
+      "src": "sliderbomb/prints/en/06-carrossel.webp",
+      "alt": "The home screen and its levels"
+     }
+    ],
+    "pt": [
+     {
+      "src": "sliderbomb/prints/pt/01-explosao.webp",
+      "alt": "Uma bomba explode e arremessa dois blocos"
+     },
+     {
+      "src": "sliderbomb/prints/pt/04-variados.webp",
+      "alt": "Gelo, esteiras e buracos no mesmo tabuleiro"
+     },
+     {
+      "src": "sliderbomb/prints/pt/05-bombas-do-mapa.webp",
+      "alt": "Bombas que já estão no mapa"
+     },
+     {
+      "src": "sliderbomb/prints/pt/03-demo.webp",
+      "alt": "Uma demonstração guiada apresenta o gelo"
+     },
+     {
+      "src": "sliderbomb/prints/pt/02-vitoria.webp",
+      "alt": "Vitória perfeita, no mínimo de lances"
+     },
+     {
+      "src": "sliderbomb/prints/pt/06-carrossel.webp",
+      "alt": "A tela inicial e as fases"
+     }
+    ]
+   },
+   "cta": {
+    "en": "Ready to light the fuse?",
+    "pt": "Pronto para acender o pavio?"
+   }
+  },
+  "infectors3": {
+   "name": "Infectors 3volution",
+   "play": "com.nuclear2.infectors3",
+   "apple": "6761837090",
+   "genre": {
+    "en": "Strategy",
+    "pt": "Estratégia"
+   },
+   "meta": {
+    "color": "#eab8f2",
+    "title": {
+     "en": "Infectors 3volution | Cell strategy for Android and iPhone",
+     "pt": "Infectors 3volution | Estratégia para Android e iPhone"
+    },
+    "description": {
+     "en": "Infect neutral cells, evolve your army and take the map before your rivals. A real-time strategy game by Nuclear². Free on Android and iPhone.",
+     "pt": "Infecte células neutras, evolua seu exército e tome o mapa antes dos rivais. Um jogo de estratégia em tempo real da Nuclear². Grátis para Android e iPhone."
+    }
+   },
+   "card": {
+    "en": "Real-time strategy with cells: infect the neutral ones, evolve your own and take the map before your rivals.",
+    "pt": "Estratégia em tempo real com células: infecte as neutras, evolua as suas e tome o mapa antes dos rivais."
+   },
+   "lead": {
+    "en": "Real-time strategy with cells. Infect the neutral ones, evolve your own and be the last team standing.",
+    "pt": "Estratégia em tempo real com células. Infecte as neutras, evolua as suas e seja o último time de pé."
+   },
+   "facts": [
+    [
+     "3",
+     {
+      "en": "rivals at most",
+      "pt": "rivais no máximo"
+     }
+    ],
+    [
+     "8",
+     {
+      "en": "languages",
+      "pt": "idiomas"
+     }
+    ]
+   ],
+   "stage": {
+    "src": "infectors3/three-way.webp",
+    "alt": {
+     "en": "Red, purple and blue cells fighting for the map",
+     "pt": "Células vermelhas, roxas e azuis disputam o mapa"
+    }
+   },
+   "features": [
+    {
+     "title": {
+      "en": "Choose the target, choose the moment",
+      "pt": "Escolha o alvo e a hora"
+     },
+     "text": {
+      "en": "Pick your cells and send the attack. Neutral cells make you grow, and rivals want the same ones.",
+      "pt": "Selecione suas células e mande o ataque. As células neutras fazem você crescer, e os rivais querem as mesmas."
+     }
+    },
+    {
+     "title": {
+      "en": "Evolve your army",
+      "pt": "Evolua seu exército"
+     },
+     "text": {
+      "en": "Spend DNA on attack, defense, regeneration and speed. Each path changes the way you play.",
+      "pt": "Gaste DNA em ataque, defesa, regeneração e velocidade. Cada caminho muda o seu jeito de jogar."
+     }
+    },
+    {
+     "title": {
+      "en": "Powers from the Lab",
+      "pt": "Poderes do Lab"
+     },
+     "text": {
+      "en": "Explosion, Sacrifice, Growth, Block, Battery, Hibernation, Speed boost area and Slow area. Used at the right time, one of them turns a match around.",
+      "pt": "Explosão, Sacrifício, Crescimento, Bloqueio, Bateria, Hibernação, Área de aceleração e Área de lentidão. Na hora certa, um deles vira a partida."
+     }
+    },
+    {
+     "title": {
+      "en": "Rivals that evolve",
+      "pt": "Rivais que evoluem"
+     },
+     "text": {
+      "en": "They get smarter with every chapter: they attack in groups, defend cells under pressure and use powers against you.",
+      "pt": "Eles ficam mais espertos a cada capítulo: atacam em grupo, defendem células sob pressão e usam poderes contra você."
+     }
+    }
+   ],
+   "shots": {
+    "en": [
+     {
+      "src": "infectors3/three-way.webp",
+      "alt": "A three-way battle"
+     },
+     {
+      "src": "infectors3/chain.webp",
+      "alt": "First steps: infect the enemy's cells"
+     },
+     {
+      "src": "infectors3/victory.webp",
+      "alt": "Three stars and the rewards"
+     }
+    ],
+    "pt": [
+     {
+      "src": "infectors3/three-way.webp",
+      "alt": "Uma batalha entre três times"
+     },
+     {
+      "src": "infectors3/chain.webp",
+      "alt": "Primeiros passos: infecte as células do inimigo"
+     },
+     {
+      "src": "infectors3/lab.webp",
+      "alt": "A árvore de regeneração no Lab"
+     },
+     {
+      "src": "infectors3/victory.webp",
+      "alt": "Três estrelas e as recompensas"
+     }
+    ]
+   },
+   "cta": {
+    "en": "Ready to infect?",
+    "pt": "Pronto para infectar?"
+   }
+  },
+  "squaremaze": {
+   "name": "Square Maze",
+   "play": "com.nuclear2.sliderbox",
+   "genre": {
+    "en": "Puzzle",
+    "pt": "Quebra-cabeça"
+   },
+   "meta": {
+    "color": "#bfe9ff",
+    "title": {
+     "en": "Square Maze | Isometric ice maze for Android",
+     "pt": "Square Maze | Labirinto de gelo isométrico para Android"
+    },
+    "description": {
+     "en": "Guide a penguin through ice mazes, push boxes and collect stars. An isometric puzzle by Nuclear². Free on Android, coming soon to iOS.",
+     "pt": "Guie um pinguim por labirintos de gelo, empurre caixas e colete estrelas. Um quebra-cabeça isométrico da Nuclear². Grátis para Android, em breve para iOS."
+    }
+   },
+   "card": {
+    "en": "A penguin, an ice maze and boxes in the way. Every level is a different maze.",
+    "pt": "Um pinguim, um labirinto de gelo e caixas no caminho. Cada fase é um labirinto diferente."
+   },
+   "lead": {
+    "en": "A penguin, an ice maze and boxes in the way. Find the path, collect the stars and get out.",
+    "pt": "Um pinguim, um labirinto de gelo e caixas no caminho. Ache a saída e colete as estrelas."
+   },
+   "facts": [
+    [
+     "31×31",
+     {
+      "en": "squares in the largest mazes",
+      "pt": "casas nos maiores labirintos"
+     }
+    ]
+   ],
+   "stage": {
+    "src": "squaremaze/maze.webp",
+    "alt": {
+     "en": "Isometric ice maze with a box and stars",
+     "pt": "Labirinto de gelo isométrico com caixa e estrelas"
+    }
+   },
+   "features": [
+    {
+     "title": {
+      "en": "Every level is a new maze",
+      "pt": "Cada fase é um labirinto novo"
+     },
+     "text": {
+      "en": "The mazes start at 17×17 squares and grow as you advance.",
+      "pt": "Os labirintos começam com 17×17 casas e crescem conforme você avança."
+     }
+    },
+    {
+     "title": {
+      "en": "Push and solve",
+      "pt": "Empurre e resolva"
+     },
+     "text": {
+      "en": "Push boxes into holes and press buttons to open doors. Some areas ask you to plan before the first step.",
+      "pt": "Empurre caixas em buracos e aperte botões para abrir portas. Algumas áreas pedem um plano antes do primeiro passo."
+     }
+    },
+    {
+     "title": {
+      "en": "Stars make you stronger",
+      "pt": "Estrelas deixam você mais forte"
+     },
+     "text": {
+      "en": "Collect stars to evolve your penguin, with more lives and regeneration.",
+      "pt": "Colete estrelas para evoluir seu pinguim, com mais vidas e regeneração."
+     }
+    },
+    {
+     "title": {
+      "en": "Beat your own record",
+      "pt": "Bata seu recorde"
+     },
+     "text": {
+      "en": "The game keeps your best time and your lowest number of moves.",
+      "pt": "O jogo guarda seu melhor tempo e seu menor número de movimentos."
+     }
+    }
+   ],
+   "shots": {
+    "en": [
+     {
+      "src": "squaremaze/maze.webp",
+      "alt": "A box and a star in the maze"
+     },
+     {
+      "src": "squaremaze/complete.webp",
+      "alt": "Level complete, with moves and time"
+     },
+     {
+      "src": "squaremaze/levels.webp",
+      "alt": "The first ten levels"
+     }
+    ],
+    "pt": [
+     {
+      "src": "squaremaze/maze.webp",
+      "alt": "Uma caixa e uma estrela no labirinto"
+     },
+     {
+      "src": "squaremaze/complete.webp",
+      "alt": "Fase completa, com movimentos e tempo"
+     },
+     {
+      "src": "squaremaze/levels.webp",
+      "alt": "As dez primeiras fases"
+     }
+    ]
+   },
+   "cta": {
+    "en": "Ready to find the way out?",
+    "pt": "Pronto para achar a saída?"
+   }
+  }
+ },
+ "moonbound": {
+  "tag": {
+   "en": "In development",
+   "pt": "Em desenvolvimento"
+  },
+  "meta": {
+   "color": "#1c1138",
+   "title": {
+    "en": "Moonbound Village devlog | Cozy werewolf RPG by Nuclear²",
+    "pt": "Diário de Moonbound Village | RPG aconchegante de lobisomens"
+   },
+   "description": {
+    "en": "The development diary of Moonbound Village, a cozy pixel art RPG by Nuclear² about werewolves, a farm and a sick forest. New screenshots every week.",
+    "pt": "Diário de Moonbound Village, RPG aconchegante em pixel art da Nuclear² sobre lobisomens, uma fazenda e uma floresta doente. Capturas novas toda semana."
+   }
+  },
+  "card": {
+   "en": "Look after your farm, help a werewolf village grow and face the corruption that took over the forest. A cozy RPG in pixel art.",
+   "pt": "Cuide da sua fazenda, ajude uma vila de lobisomens a crescer e enfrente a corrupção que tomou a floresta. Um RPG aconchegante em pixel art."
+  },
+  "read": {
+   "en": "Read the devlog",
+   "pt": "Ler o diário de desenvolvimento"
+  },
+  "dusk_alt": {
+   "en": "A red-roofed house, a vegetable garden and a waterfall at dusk",
+   "pt": "Casa de telhado vermelho, horta e cachoeira ao entardecer"
+  },
+  "night_alt": {
+   "en": "The village at night, with the moon and the lamps lit",
+   "pt": "A vila à noite, com a lua e os postes acesos"
+  },
+  "intro": {
+   "en": "The diary of a cozy RPG about werewolves, a farm and a sick forest. Every week: what changed in the game and how it looks now. There is no release date yet.",
+   "pt": "O diário de um RPG aconchegante sobre lobisomens, uma fazenda e uma floresta doente. Toda semana, o que mudou no jogo e como ele está agora. Ainda não há data de lançamento."
+  }
+ }
+}

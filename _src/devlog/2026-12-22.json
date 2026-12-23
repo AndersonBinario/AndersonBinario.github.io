@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-22",
+ "title": {
+  "en": "The whole game went isometric",
+  "pt": "O jogo inteiro mudou de ângulo"
+ },
+ "body": [
+  {
+   "en": "The village, the house and the forest are now isometric. The old world, seen from above, is gone from the project.",
+   "pt": "A vila, a casa e a floresta agora são isométricas. O mundo antigo, visto de cima, saiu do projeto."
+  },
+  {
+   "en": "The light follows the day. Drag to see the same village at four times of day:",
+   "pt": "A luz acompanha o dia. Arraste para ver a mesma vila em quatro momentos do dia:"
+  },
+  {
+   "type": "slides",
+   "label": {
+    "en": "Time of day",
+    "pt": "Hora do dia"
+   },
+   "items": [
+    {
+     "src": "moonbound/village-morning.webp",
+     "label": {
+      "en": "Morning",
+      "pt": "Manhã"
+     },
+     "alt": {
+      "en": "The village: morning",
+      "pt": "A vila: manhã"
+     }
+    },
+    {
+     "src": "moonbound/village-noon.webp",
+     "label": {
+      "en": "Noon",
+      "pt": "Meio-dia"
+     },
+     "alt": {
+      "en": "The village: noon",
+      "pt": "A vila: meio-dia"
+     }
+    },
+    {
+     "src": "moonbound/village-dusk.webp",
+     "label": {
+      "en": "Dusk",
+      "pt": "Entardecer"
+     },
+     "alt": {
+      "en": "The village: dusk",
+      "pt": "A vila: entardecer"
+     }
+    },
+    {
+     "src": "moonbound/village-night.webp",
+     "label": {
+      "en": "Night",
+      "pt": "Noite"
+     },
+     "alt": {
+      "en": "The village: night",
+      "pt": "A vila: noite"
+     }
+    }
+   ]
+  },
+  {
+   "en": "The hero and the villagers are werewolves, but they still look human in the screenshots. Their new look is on the list.",
+   "pt": "O herói e os moradores são lobisomens, mas nas capturas ainda parecem humanos. O visual novo deles está na lista."
+  },
+  {
+   "en": "There are two of us now: Lucas Carvalho takes care of the combat, and I take care of the farm.",
+   "pt": "Agora somos dois: Lucas Carvalho cuida do combate, e eu cuido da fazenda."
+  },
+  {
+   "en": "Next: three new maps, with the farm, a bigger village and the quarry.",
+   "pt": "A seguir: três mapas novos, com a fazenda, a vila maior e a pedreira."
+  }
+ ]
+}

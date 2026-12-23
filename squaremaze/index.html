@@ -1,183 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Square Maze — Isometric Puzzle Game | Android &amp; iOS</title>
-  <meta name="description" content="Navigate procedurally generated isometric mazes with a penguin. Collect stars, push boxes and solve puzzles across infinite levels. Free on Android and iOS.">
-
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://www.binario.dev.br/squaremaze/">
-  <meta property="og:title"       content="Square Maze — Isometric Puzzle Game">
-  <meta property="og:description" content="Navigate procedurally generated mazes with a penguin. Collect stars and solve puzzles.">
-  <meta property="og:image"       content="https://www.binario.dev.br/assets/img/squaremaze/og.png">
-  <link rel="canonical" href="https://www.binario.dev.br/squaremaze/">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="stylesheet" href="/assets/css/game.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Square Maze | Isometric ice maze for Android</title>
+<meta name="description" content="Guide a penguin through ice mazes, push boxes and collect stars. An isometric puzzle by Nuclear². Free on Android, coming soon to iOS.">
+<link rel="canonical" href="https://www.binario.dev.br/squaremaze/">
+<link rel="alternate" hreflang="en" href="https://www.binario.dev.br/squaremaze/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/squaremaze/">
+<link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/squaremaze/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuclear²">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.binario.dev.br/squaremaze/">
+<meta property="og:title" content="Square Maze | Isometric ice maze for Android">
+<meta property="og:description" content="Guide a penguin through ice mazes, push boxes and collect stars. An isometric puzzle by Nuclear². Free on Android, coming soon to iOS.">
+<meta property="og:image" content="https://www.binario.dev.br/assets/img/og/squaremaze.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Square Maze | Isometric ice maze for Android">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#bfe9ff">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/tilt-warp.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.binario.dev.br/#org", "name": "Nuclear²", "alternateName": "Nuclear2", "url": "https://www.binario.dev.br/", "logo": "https://www.binario.dev.br/assets/img/apple-touch-icon.png", "founder": {"@type": "Person", "name": "Anderson Binário", "sameAs": ["https://github.com/AndersonBinario", "https://www.linkedin.com/in/andersonperes/"]}, "sameAs": ["https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"]}, {"@type": ["VideoGame", "MobileApplication"], "name": "Square Maze", "url": "https://www.binario.dev.br/squaremaze/", "description": "Guide a penguin through ice mazes, push boxes and collect stars. An isometric puzzle by Nuclear². Free on Android, coming soon to iOS.", "image": "https://www.binario.dev.br/assets/img/squaremaze/icon.png", "screenshot": ["https://www.binario.dev.br/assets/img/squaremaze/maze.webp", "https://www.binario.dev.br/assets/img/squaremaze/complete.webp", "https://www.binario.dev.br/assets/img/squaremaze/levels.webp"], "operatingSystem": "Android", "applicationCategory": "GameApplication", "genre": "Puzzle", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": {"@id": "https://www.binario.dev.br/#org"}, "sameAs": ["https://play.google.com/store/apps/details?id=com.nuclear2.sliderbox"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nuclear²", "item": "https://www.binario.dev.br/"}, {"@type": "ListItem", "position": 2, "name": "Square Maze", "item": "https://www.binario.dev.br/squaremaze/"}]}]}</script>
 </head>
-<body class="game-squaremaze">
-
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a href="/" class="nav-back">← <span data-i18n="nav.back">Games</span></a>
-      <div class="nav-links" id="nav-links">
-        <a href="/#games"   data-i18n="nav.games">Games</a>
-        <a href="/#about"   data-i18n="nav.about">About</a>
-        <a href="/#contact" data-i18n="nav.contact">Contact</a>
-        <div class="lang-toggle">
-          <button data-lang-btn="en">EN</button>
-          <button data-lang-btn="pt-br">PT</button>
-        </div>
-      </div>
-      <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
-    <section class="game-hero">
-      <div class="container">
-        <img src="/assets/img/squaremaze/icon.png"
-             alt="Square Maze"
-             class="game-hero-icon"
-             width="100" height="100"
-             onerror="this.style.display='none'">
-        <h1 class="game-hero-title" data-i18n="game.squaremaze.name">Square Maze</h1>
-        <p class="game-hero-tagline"  data-i18n="game.squaremaze.hero.tagline">Isometric maze puzzle with a penguin.</p>
-        <p class="game-hero-subtitle" data-i18n="game.squaremaze.hero.subtitle">Navigate procedurally generated mazes, collect stars and solve puzzles. Every level is a new challenge.</p>
-        <div class="game-hero-ctas">
-          <a href="https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game"
-             data-i18n="game.squaremaze.download.android">Download on Google Play</a>
-          <a href="#"
-             aria-disabled="true"
-             rel="noopener noreferrer"
-             title="Coming soon to iOS"
-             class="btn btn-game-outline"
-             data-i18n="game.squaremaze.download.ios">Download on App Store</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="screenshots">
-      <div class="container">
-        <h2 class="section-title" data-i18n="game.screenshots">Screenshots</h2>
-        <div class="screenshots-grid">
-          <div class="screenshot-item">
-            <img src="/assets/img/squaremaze/screenshot-1.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.squaremaze.s1.caption">Isometric maze navigation</p>
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/squaremaze/screenshot-2.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.squaremaze.s2.caption">Procedural level generation</p>
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/squaremaze/screenshot-3.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.squaremaze.s3.caption">Box-pushing puzzles</p>
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/squaremaze/screenshot-4.png" alt="" loading="lazy" width="270" height="480">
-            <p class="screenshot-caption" data-i18n="game.squaremaze.s4.caption">Star collection and progression</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="features">
-      <div class="container">
-
-        <div class="feature-block">
-          <div class="feature-text">
-            <div class="feature-icon">🐧</div>
-            <h2 class="feature-title" data-i18n="game.squaremaze.f1.title">Isometric Puzzle</h2>
-            <p class="feature-desc"  data-i18n="game.squaremaze.f1.desc">Guide your penguin through an isometric grid, sliding across icy surfaces, avoiding traps and collecting stars to progress.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/squaremaze/feature-1.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block reverse">
-          <div class="feature-text">
-            <div class="feature-icon">🗺️</div>
-            <h2 class="feature-title" data-i18n="game.squaremaze.f2.title">Procedural Generation</h2>
-            <p class="feature-desc"  data-i18n="game.squaremaze.f2.desc">Every maze is generated from a unique seed — no two levels are alike. The grid grows as you advance, from 17×17 to 31×31, increasing complexity naturally.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/squaremaze/feature-2.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block">
-          <div class="feature-text">
-            <div class="feature-icon">📦</div>
-            <h2 class="feature-title" data-i18n="game.squaremaze.f3.title">Push &amp; Solve</h2>
-            <p class="feature-desc"  data-i18n="game.squaremaze.f3.desc">Push boxes into holes, press buttons to open doors, and navigate puzzle zones that require planning ahead to escape.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/squaremaze/feature-3.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block reverse">
-          <div class="feature-text">
-            <div class="feature-icon">⭐</div>
-            <h2 class="feature-title" data-i18n="game.squaremaze.f4.title">Star Progression</h2>
-            <p class="feature-desc"  data-i18n="game.squaremaze.f4.desc">Collect stars to unlock new characters. Track your best time and lowest action count — challenge yourself to perfect every level.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/squaremaze/feature-4.svg" alt="" loading="lazy" width="270" height="480"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="game-cta">
-      <div class="container">
-        <h2 class="game-cta-title" data-i18n="game.squaremaze.cta">Ready to solve?</h2>
-        <div class="game-cta-buttons">
-          <a href="https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game"
-             data-i18n="game.squaremaze.download.android">Download on Google Play</a>
-          <a href="#"
-             aria-disabled="true"
-             rel="noopener noreferrer"
-             title="Coming soon to iOS"
-             class="btn btn-game-outline"
-             data-i18n="game.squaremaze.download.ios">Download on App Store</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-privacy">
-        <a href="/infectors3/privacy" data-i18n="footer.privacy.infectors3">Infectors 3volution — Privacy</a>
-        <a href="/squaremaze/privacy" data-i18n="footer.privacy.squaremaze">Square Maze — Privacy</a>
-        <a href="/maze/privacy"       data-i18n="footer.privacy.maze">Maze — Privacy</a>
-      </div>
-      <div class="lang-toggle">
-        <button data-lang-btn="en">EN</button>
-        <button data-lang-btn="pt-br">PT</button>
-      </div>
-      <p class="footer-copy" data-i18n="footer.copyright">© 2026 Anderson Binário. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="/assets/js/i18n.js"></script>
-  <script src="/assets/js/main.js"></script>
+<body class="t-squaremaze">
+<a class="skip" href="#main">Skip to content</a>
+<div class="lang-bar" id="lang-bar" lang="pt-BR" hidden><div class="w"><span>Este site também está em português.</span><a href="/pt-br/squaremaze/">Ver em português</a><button type="button">Fechar</button></div></div>
+<nav class="nav"><div class="w"><a class="logo" href="/">Nuclear²</a><a href="/#games">Games</a><a href="/moonbound-village/">Devlog</a><a href="/#studio">Studio</a><a href="/pt-br/squaremaze/" lang="pt-BR" hreflang="pt-BR">Português</a></div></nav>
+<main id="main">
+<section class="hero"><div class="w"><div>
+<h1>Square Maze</h1>
+<p>A penguin, an ice maze and boxes in the way. Find the path, collect the stars and get out.</p>
+<ul class="facts"><li><b>31×31</b> squares in the largest mazes</li></ul>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbox&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><span class="soon">iOS coming soon</span></div>
+</div><div class="stage"><img class="framed" src="/assets/img/squaremaze/maze.webp" width="540" height="1039" alt="Isometric ice maze with a box and stars" fetchpriority="high"></div></div></section>
+<section class="how"><div class="w">
+<section><h2>Every level is a new maze</h2><p>The mazes start at 17×17 squares and grow as you advance.</p></section>
+<section><h2>Push and solve</h2><p>Push boxes into holes and press buttons to open doors. Some areas ask you to plan before the first step.</p></section>
+<section><h2>Stars make you stronger</h2><p>Collect stars to evolve your penguin, with more lives and regeneration.</p></section>
+<section><h2>Beat your own record</h2><p>The game keeps your best time and your lowest number of moves.</p></section>
+</div></section>
+<section class="shots"><div class="w"><h2>Screenshots</h2></div>
+<ul class="strip" tabindex="0" aria-label="Screenshots">
+<li><img src="/assets/img/squaremaze/maze.webp" width="540" height="1039" alt="A box and a star in the maze" loading="lazy"><span>A box and a star in the maze</span></li>
+<li><img src="/assets/img/squaremaze/complete.webp" width="540" height="1039" alt="Level complete, with moves and time" loading="lazy"><span>Level complete, with moves and time</span></li>
+<li><img src="/assets/img/squaremaze/levels.webp" width="540" height="1039" alt="The first ten levels" loading="lazy"><span>The first ten levels</span></li>
+</ul><div class="w"></div></section>
+<section class="last"><div class="w"><h2>Ready to find the way out?</h2><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbox&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><span class="soon">iOS coming soon</span></div></div></section>
+</main>
+<footer class="foot"><div class="w"><p>© 2026 Nuclear², by Anderson Binário</p><span>Privacy:</span><a href="/sliderbomb/privacy">SliderBomb</a><a href="/infectors3/privacy">Infectors 3volution</a><a href="/squaremaze/privacy">Square Maze</a></div></footer>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

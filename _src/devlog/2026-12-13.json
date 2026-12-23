@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-13",
+ "title": {
+  "en": "Before and after",
+  "pt": "Antes e depois"
+ },
+ "body": [
+  {
+   "en": "The game started on November 29, seen from above. It worked, but it didn't have the look I wanted. I redid the style from scratch.",
+   "pt": "O jogo começou em 29 de novembro, visto de cima. Funcionava, mas não tinha a cara que eu queria. Refiz o estilo do zero."
+  },
+  {
+   "type": "compare",
+   "items": [
+    {
+     "src": "moonbound/top-down.webp",
+     "alt": {
+      "en": "Old version, seen from above",
+      "pt": "Versão antiga, vista de cima"
+     },
+     "caption": {
+      "en": "Early December",
+      "pt": "Começo de dezembro"
+     }
+    },
+    {
+     "src": "moonbound/garden-noon.webp",
+     "alt": {
+      "en": "New isometric version, with the house and the garden",
+      "pt": "Versão nova, isométrica, com a casa e a horta"
+     },
+     "caption": {
+      "en": "With the new style, days later",
+      "pt": "Com o estilo novo, dias depois"
+     }
+    }
+   ]
+  }
+ ]
+}

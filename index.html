@@ -1,207 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anderson Binário — Mobile Game Developer</title>
-  <meta name="description" content="Indie mobile game developer from Brazil building strategy and puzzle games for Android and iOS with Kotlin and LibGDX.">
-
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://www.binario.dev.br/">
-  <meta property="og:title"       content="Anderson Binário — Mobile Game Developer">
-  <meta property="og:description" content="Indie mobile game developer from Brazil building strategy and puzzle games for Android and iOS.">
-  <meta property="og:image"       content="https://www.binario.dev.br/assets/img/og-home.png">
-  <link rel="canonical" href="https://www.binario.dev.br/">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuclear² | Indie mobile games by Anderson Binário</title>
+<meta name="description" content="Games by Nuclear², an independent studio from Brazil: SliderBomb, Infectors 3volution, Square Maze and Moonbound Village, now in development.">
+<link rel="canonical" href="https://www.binario.dev.br/">
+<link rel="alternate" hreflang="en" href="https://www.binario.dev.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuclear²">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.binario.dev.br/">
+<meta property="og:title" content="Nuclear² | Indie mobile games by Anderson Binário">
+<meta property="og:description" content="Games by Nuclear², an independent studio from Brazil: SliderBomb, Infectors 3volution, Square Maze and Moonbound Village, now in development.">
+<meta property="og:image" content="https://www.binario.dev.br/assets/img/og/home-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nuclear² | Indie mobile games by Anderson Binário">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c2a5c">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/tilt-warp.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.binario.dev.br/#org", "name": "Nuclear²", "alternateName": "Nuclear2", "url": "https://www.binario.dev.br/", "logo": "https://www.binario.dev.br/assets/img/apple-touch-icon.png", "founder": {"@type": "Person", "name": "Anderson Binário", "sameAs": ["https://github.com/AndersonBinario", "https://www.linkedin.com/in/andersonperes/"]}, "sameAs": ["https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"]}, {"@type": "WebSite", "name": "Nuclear²", "alternateName": "Nuclear2", "url": "https://www.binario.dev.br/", "publisher": {"@id": "https://www.binario.dev.br/#org"}}]}</script>
 </head>
-<body>
-
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a href="/" class="nav-logo">Anderson <span>Binário</span></a>
-      <div class="nav-links" id="nav-links">
-        <a href="#games"   data-i18n="nav.games">Games</a>
-        <a href="#about"   data-i18n="nav.about">About</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-        <div class="lang-toggle">
-          <button data-lang-btn="en">EN</button>
-          <button data-lang-btn="pt-br">PT</button>
-        </div>
-      </div>
-      <button class="nav-burger" id="nav-burger"
-              aria-label="Menu"
-              aria-expanded="false"
-              aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
-
-  <section class="hero">
-    <div class="container">
-      <div class="hero-content">
-        <p class="hero-label" data-i18n="hero.label">Mobile Game Developer</p>
-        <h1 class="hero-title" data-i18n="hero.tagline">Crafting mobile games, one mechanic at a time.</h1>
-        <p class="hero-subtitle" data-i18n="hero.subtitle">Indie developer building strategy and puzzle games for Android &amp; iOS using Kotlin and LibGDX.</p>
-        <div class="hero-ctas">
-          <a href="#games" class="btn btn-primary" data-i18n="hero.cta.games">See my games</a>
-          <a href="https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-outline"
-             data-i18n="hero.cta.playstore">Google Play</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="games">
-    <div class="container">
-      <h2 class="section-title" data-i18n="section.games">My Games</h2>
-      <div class="games-grid">
-
-        <div class="game-card">
-          <img src="/assets/img/infectors3/icon.png"
-               alt="Infectors 3volution icon"
-               class="game-card-icon"
-               width="128" height="128" loading="lazy"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <div class="game-card-icon-placeholder" style="display:none"></div>
-          <h3>Infectors 3volution</h3>
-          <p data-i18n="game.infectors3.tagline">Cell strategy: infect, evolve and dominate.</p>
-          <div class="game-badges">
-            <span class="badge" data-i18n="badge.android">Android</span>
-            <span class="badge" data-i18n="badge.ios">iOS</span>
-          </div>
-          <a href="/infectors3/" class="btn btn-outline" data-i18n="game.learn_more">Learn more</a>
-        </div>
-
-        <div class="game-card">
-          <img src="/assets/img/squaremaze/icon.png"
-               alt="Square Maze icon"
-               class="game-card-icon"
-               width="128" height="128" loading="lazy"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <div class="game-card-icon-placeholder" style="display:none"></div>
-          <h3>Square Maze</h3>
-          <p data-i18n="game.squaremaze.tagline">Isometric maze puzzle with a penguin.</p>
-          <div class="game-badges">
-            <span class="badge" data-i18n="badge.android">Android</span>
-            <span class="badge" data-i18n="badge.ios">iOS</span>
-          </div>
-          <a href="/squaremaze/" class="btn btn-outline" data-i18n="game.learn_more">Learn more</a>
-        </div>
-
-        <div class="game-card">
-          <img src="/assets/img/sliderbomb/icon.png"
-               alt="SliderBomb icon"
-               class="game-card-icon"
-               width="128" height="128" loading="lazy"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <div class="game-card-icon-placeholder" style="display:none"></div>
-          <h3>SliderBomb</h3>
-          <p data-i18n="game.sliderbomb.tagline">Sliding block puzzle with bombs.</p>
-          <div class="game-badges">
-            <span class="badge" data-i18n="badge.android">Android</span>
-            <span class="badge" data-i18n="badge.ios">iOS</span>
-          </div>
-          <a href="/sliderbomb/" class="btn btn-outline" data-i18n="game.learn_more">Learn more</a>
-        </div>
-
-        <div class="game-card">
-          <div class="game-card-icon-placeholder"></div>
-          <h3>Maze</h3>
-          <p data-i18n="game.maze.tagline">A new maze adventure. Coming soon.</p>
-          <div class="game-badges">
-            <span class="badge badge-soon" data-i18n="badge.coming_soon">Coming soon</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="sr-only" data-i18n="section.about">About</h2>
-      <div class="about-inner">
-        <div>
-          <img src="/assets/img/avatar.png"
-               alt="Anderson Binário"
-               class="about-avatar"
-               width="200" height="200" loading="lazy"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-          <div class="about-avatar-placeholder" style="display:none"></div>
-        </div>
-        <div class="about-text">
-          <h3 data-i18n="about.name">Anderson Binário</h3>
-          <p data-i18n="about.p1">I'm an indie mobile game developer based in Brazil, publishing games under the Nuclear² label.</p>
-          <p data-i18n="about.p2">I build games with Kotlin and LibGDX — focusing on mechanics that are simple to learn but difficult to master.</p>
-          <p data-i18n="about.p3">Currently working on expanding my catalog to iOS and growing each title through organic discovery.</p>
-          <div class="stack-tags">
-            <span class="stack-tag">Kotlin</span>
-            <span class="stack-tag">LibGDX</span>
-            <span class="stack-tag">Android</span>
-            <span class="stack-tag">iOS</span>
-            <span class="stack-tag">RoboVM</span>
-            <span class="stack-tag">Firebase</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact">
-    <div class="container">
-      <h2 class="section-title" data-i18n="section.contact">Contact</h2>
-      <div class="contact-links">
-        <a href="mailto:anderson.binario@gmail.com" class="contact-link">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="2" y="4" width="20" height="16" rx="2"/>
-            <path d="m2 7 10 7 10-7"/>
-          </svg>
-          anderson.binario@gmail.com
-        </a>
-        <a href="https://github.com/AndersonBinario" target="_blank" rel="noopener noreferrer" class="contact-link">
-          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
-          </svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/andersonperes/" target="_blank" rel="noopener noreferrer" class="contact-link">
-          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-          </svg>
-          LinkedIn
-        </a>
-      </div>
-    </div>
-  </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-privacy">
-        <a href="/infectors3/privacy" data-i18n="footer.privacy.infectors3">Infectors 3volution — Privacy</a>
-        <a href="/squaremaze/privacy" data-i18n="footer.privacy.squaremaze">Square Maze — Privacy</a>
-        <a href="/maze/privacy"       data-i18n="footer.privacy.maze">Maze — Privacy</a>
-        <a href="/sliderbomb/privacy" data-i18n="footer.privacy.sliderbomb">SliderBomb — Privacy</a>
-      </div>
-      <div class="lang-toggle">
-        <button data-lang-btn="en">EN</button>
-        <button data-lang-btn="pt-br">PT</button>
-      </div>
-      <p class="footer-copy" data-i18n="footer.copyright">© 2026 Anderson Binário. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="/assets/js/i18n.js"></script>
-  <script src="/assets/js/main.js"></script>
+<body class="t-home">
+<a class="skip" href="#main">Skip to content</a>
+<div class="lang-bar" id="lang-bar" lang="pt-BR" hidden><div class="w"><span>Este site também está em português.</span><a href="/pt-br/">Ver em português</a><button type="button">Fechar</button></div></div>
+<nav class="nav"><div class="w"><a class="logo" href="/">Nuclear²</a><a href="/#games">Games</a><a href="/moonbound-village/">Devlog</a><a href="/#studio">Studio</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português</a></div></nav>
+<main id="main">
+<h1 class="sr">Nuclear²: indie mobile games</h1>
+<section class="hero t-sliderbomb" id="games"><div class="w"><div>
+<h2>SliderBomb</h2>
+<p>You don't move the block: you place the bomb. The blast launches it, and the challenge is making every block stop in the right spot.</p>
+<ul class="facts"><li><b>11,540</b> levels</li><li><b>3</b> challenges a day</li><li>Plays offline</li></ul>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6822093176">Download on the App Store</a></div>
+<p class="more"><a href="/sliderbomb/">More about SliderBomb</a></p>
+</div><div class="stage"><img src="/assets/img/sliderbomb/prints/en/01-explosao.webp" width="342" height="721" alt="SliderBomb level 194, with a bomb going off and throwing two blocks" fetchpriority="high"></div></div></section>
+<section class="moon t-moonbound"><img class="scene px" src="/assets/img/moonbound/village-dusk.webp" width="1202" height="540" alt="A red-roofed house, a vegetable garden and a waterfall at dusk" loading="lazy">
+<div class="w"><div><span class="tag">In development</span><h2>Moonbound Village</h2></div>
+<div><p>Look after your farm, help a werewolf village grow and face the corruption that took over the forest. A cozy RPG in pixel art.</p><div class="row"><a class="btn" href="/moonbound-village/">Read the devlog</a></div></div></div></section>
+<section class="duo">
+<article class="half t-infectors3"><div><header><img src="/assets/img/infectors3/icon.webp" width="192" height="192" alt="" loading="lazy"><h2><a href="/infectors3/">Infectors 3volution</a></h2></header><p>Real-time strategy with cells: infect the neutral ones, evolve your own and take the map before your rivals.</p><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.infectors3&amp;referrer=utm_source%3Dsite">Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6761837090">App Store</a></div></div><div class="shot"><img src="/assets/img/infectors3/three-way.webp" width="540" height="1109" alt="Red, purple and blue cells fighting for the map" loading="lazy"></div></article>
+<article class="half t-squaremaze"><div><header><img src="/assets/img/squaremaze/icon.webp" width="192" height="192" alt="" loading="lazy"><h2><a href="/squaremaze/">Square Maze</a></h2></header><p>A penguin, an ice maze and boxes in the way. Every level is a different maze.</p><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbox&amp;referrer=utm_source%3Dsite">Google Play</a><span class="soon">iOS coming soon</span></div></div><div class="shot"><img src="/assets/img/squaremaze/maze.webp" width="540" height="1039" alt="Isometric ice maze with a box and stars" loading="lazy"></div></article>
+</section>
+<section class="studio" id="studio"><div class="w"><img src="/assets/img/avatar.webp" width="150" height="150" alt="Anderson Binário" loading="lazy"><div><h2 id="about">An independent studio from Brazil</h2>
+<p>Nuclear² is Anderson Binário's studio. The games here are simple to learn and hard to master.</p>
+<div class="links" id="contact"><a href="mailto:anderson.binario@gmail.com">anderson.binario@gmail.com</a><a href="https://github.com/AndersonBinario">GitHub</a><a href="https://www.linkedin.com/in/andersonperes/">LinkedIn</a></div></div></div></section>
+</main>
+<footer class="foot"><div class="w"><p>© 2026 Nuclear², by Anderson Binário</p><span>Privacy:</span><a href="/sliderbomb/privacy">SliderBomb</a><a href="/infectors3/privacy">Infectors 3volution</a><a href="/squaremaze/privacy">Square Maze</a></div></footer>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

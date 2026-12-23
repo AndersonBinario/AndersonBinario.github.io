@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-21",
+ "title": {
+  "en": "The forest got sick",
+  "pt": "A floresta ficou doente"
+ },
+ "body": [
+  {
+   "en": "East of the village, half of the forest was taken by corruption: purple trees, dark water and slimes along the way.",
+   "pt": "A leste da vila, metade da floresta foi tomada pela corrupção: árvores roxas, água escura e slimes no caminho."
+  },
+  {
+   "type": "image",
+   "src": "moonbound/forest.webp",
+   "alt": {
+    "en": "Corrupted forest with purple trees and a dark lake",
+    "pt": "Floresta corrompida com árvores roxas e lago escuro"
+   }
+  }
+ ]
+}

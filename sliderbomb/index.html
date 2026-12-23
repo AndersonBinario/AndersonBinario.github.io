@@ -1,182 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SliderBomb — Sliding Block Puzzle | Android and iPhone</title>
-  <meta name="description" content="Slide blocks, place bombs and clear the way. A pure logic puzzle with 11,540 levels, no timers and no lives. Free on Android and iPhone.">
-
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://www.binario.dev.br/sliderbomb/">
-  <meta property="og:title"       content="SliderBomb — Sliding Block Puzzle">
-  <meta property="og:description" content="Slide blocks, place bombs and clear the way. No timers, no lives.">
-  <meta property="og:image"       content="https://www.binario.dev.br/assets/img/sliderbomb/og.png">
-  <link rel="canonical" href="https://www.binario.dev.br/sliderbomb/">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="stylesheet" href="/assets/css/game.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SliderBomb | Bomb and block puzzle for Android and iPhone</title>
+<meta name="description" content="Place the bomb, launch the block and make it stop in the right spot. A pure logic puzzle by Nuclear² with 11,540 levels, no timer and no lives. Free.">
+<link rel="canonical" href="https://www.binario.dev.br/sliderbomb/">
+<link rel="alternate" hreflang="en" href="https://www.binario.dev.br/sliderbomb/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.binario.dev.br/pt-br/sliderbomb/">
+<link rel="alternate" hreflang="x-default" href="https://www.binario.dev.br/sliderbomb/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nuclear²">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://www.binario.dev.br/sliderbomb/">
+<meta property="og:title" content="SliderBomb | Bomb and block puzzle for Android and iPhone">
+<meta property="og:description" content="Place the bomb, launch the block and make it stop in the right spot. A pure logic puzzle by Nuclear² with 11,540 levels, no timer and no lives. Free.">
+<meta property="og:image" content="https://www.binario.dev.br/assets/img/og/sliderbomb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SliderBomb | Bomb and block puzzle for Android and iPhone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c2a5c">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/tilt-warp.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.binario.dev.br/#org", "name": "Nuclear²", "alternateName": "Nuclear2", "url": "https://www.binario.dev.br/", "logo": "https://www.binario.dev.br/assets/img/apple-touch-icon.png", "founder": {"@type": "Person", "name": "Anderson Binário", "sameAs": ["https://github.com/AndersonBinario", "https://www.linkedin.com/in/andersonperes/"]}, "sameAs": ["https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"]}, {"@type": ["VideoGame", "MobileApplication"], "name": "SliderBomb", "url": "https://www.binario.dev.br/sliderbomb/", "description": "Place the bomb, launch the block and make it stop in the right spot. A pure logic puzzle by Nuclear² with 11,540 levels, no timer and no lives. Free.", "image": "https://www.binario.dev.br/assets/img/sliderbomb/icon.png", "screenshot": ["https://www.binario.dev.br/assets/img/sliderbomb/prints/en/01-explosao.webp", "https://www.binario.dev.br/assets/img/sliderbomb/prints/en/04-variados.webp", "https://www.binario.dev.br/assets/img/sliderbomb/prints/en/05-bombas-do-mapa.webp", "https://www.binario.dev.br/assets/img/sliderbomb/prints/en/03-demo.webp", "https://www.binario.dev.br/assets/img/sliderbomb/prints/en/02-vitoria.webp", "https://www.binario.dev.br/assets/img/sliderbomb/prints/en/06-carrossel.webp"], "operatingSystem": "Android, iOS", "applicationCategory": "GameApplication", "genre": "Puzzle", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": {"@id": "https://www.binario.dev.br/#org"}, "sameAs": ["https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb", "https://apps.apple.com/app/id6822093176"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nuclear²", "item": "https://www.binario.dev.br/"}, {"@type": "ListItem", "position": 2, "name": "SliderBomb", "item": "https://www.binario.dev.br/sliderbomb/"}]}]}</script>
 </head>
-<body class="game-sliderbomb">
-
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a href="/" class="nav-back">← <span data-i18n="nav.back">Games</span></a>
-      <div class="nav-links" id="nav-links">
-        <a href="/#games"   data-i18n="nav.games">Games</a>
-        <a href="/#about"   data-i18n="nav.about">About</a>
-        <a href="/#contact" data-i18n="nav.contact">Contact</a>
-        <div class="lang-toggle">
-          <button data-lang-btn="en">EN</button>
-          <button data-lang-btn="pt-br">PT</button>
-        </div>
-      </div>
-      <button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <main>
-    <section class="game-hero">
-      <div class="container">
-        <img src="/assets/img/sliderbomb/icon.png"
-             alt="SliderBomb"
-             class="game-hero-icon"
-             width="100" height="100"
-             onerror="this.style.display='none'">
-        <h1 class="game-hero-title" data-i18n="game.sliderbomb.name">SliderBomb</h1>
-        <p class="game-hero-tagline"  data-i18n="game.sliderbomb.hero.tagline">Slide, blast, solve.</p>
-        <p class="game-hero-subtitle" data-i18n="game.sliderbomb.hero.subtitle">The block doesn't stop where you want. It slides until it hits something. A pure logic puzzle: no timer, no lives, no luck.</p>
-        <div class="game-hero-ctas">
-          <a href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game"
-             data-i18n="game.sliderbomb.download.android">Download on Google Play</a>
-          <a href="https://apps.apple.com/app/id6822093176"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game-outline"
-             data-i18n="game.sliderbomb.download.ios">Download on App Store</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="screenshots">
-      <div class="container">
-        <h2 class="section-title" data-i18n="game.screenshots">Screenshots</h2>
-        <div class="screenshots-grid">
-          <div class="screenshot-item">
-            <img src="/assets/img/sliderbomb/prints/en/01-explosao.jpg" data-i18n-src="game.sliderbomb.print1" alt="Bomb blast throwing two blocks" loading="lazy" width="540" height="960">
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/sliderbomb/prints/en/02-vitoria.jpg" data-i18n-src="game.sliderbomb.print2" alt="Perfect win screen" loading="lazy" width="540" height="960">
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/sliderbomb/prints/en/03-demo.jpg" data-i18n-src="game.sliderbomb.print3" alt="Guided demo of ice" loading="lazy" width="540" height="960">
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/sliderbomb/prints/en/04-variados.jpg" data-i18n-src="game.sliderbomb.print4" alt="Ice, conveyors and holes" loading="lazy" width="540" height="960">
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/sliderbomb/prints/en/05-bombas-do-mapa.jpg" data-i18n-src="game.sliderbomb.print5" alt="Map bombs with their reach" loading="lazy" width="540" height="960">
-          </div>
-          <div class="screenshot-item">
-            <img src="/assets/img/sliderbomb/prints/en/06-carrossel.jpg" data-i18n-src="game.sliderbomb.print6" alt="Home screen with the level carousel" loading="lazy" width="540" height="960">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="features">
-      <div class="container">
-
-        <div class="feature-block">
-          <div class="feature-text">
-            <div class="feature-icon">🧊</div>
-            <h2 class="feature-title" data-i18n="game.sliderbomb.f1.title">One Rule</h2>
-            <p class="feature-desc"  data-i18n="game.sliderbomb.f1.desc">Push a block and it travels until it meets an obstacle. That's the whole rule — walls become footholds and pits become shortcuts.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/sliderbomb/prints/en/01-explosao.jpg" data-i18n-src="game.sliderbomb.print1" alt="" loading="lazy" width="540" height="960"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block reverse">
-          <div class="feature-text">
-            <div class="feature-icon">💣</div>
-            <h2 class="feature-title" data-i18n="game.sliderbomb.f2.title">Bombs With Consequences</h2>
-            <p class="feature-desc"  data-i18n="game.sliderbomb.f2.desc">Cross-blast bombs open the path you needed, or destroy the one you were counting on. Placement is half the problem.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/sliderbomb/prints/en/05-bombas-do-mapa.jpg" data-i18n-src="game.sliderbomb.print5" alt="" loading="lazy" width="540" height="960"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block">
-          <div class="feature-text">
-            <div class="feature-icon">🧩</div>
-            <h2 class="feature-title" data-i18n="game.sliderbomb.f3.title">New Mechanics, One at a Time</h2>
-            <p class="feature-desc"  data-i18n="game.sliderbomb.f3.desc">Ice that won't let you stop, conveyors, springs, teleports, doors and buttons. Each one debuts with a guided demo before the levels build on it.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/sliderbomb/prints/en/03-demo.jpg" data-i18n-src="game.sliderbomb.print3" alt="" loading="lazy" width="540" height="960"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-        <div class="feature-block reverse">
-          <div class="feature-text">
-            <div class="feature-icon">↩️</div>
-            <h2 class="feature-title" data-i18n="game.sliderbomb.f4.title">No Timers, No Lives</h2>
-            <p class="feature-desc"  data-i18n="game.sliderbomb.f4.desc">Unlimited undo, plays offline, no account. Fail as often as you like — failing here is how you think.</p>
-          </div>
-          <div class="feature-image">
-            <img src="/assets/img/sliderbomb/prints/en/04-variados.jpg" data-i18n-src="game.sliderbomb.print4" alt="" loading="lazy" width="540" height="960"
-                 onerror="this.parentElement.innerHTML='<div class=\'feature-image-placeholder\'>Art coming soon</div>'">
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="game-cta">
-      <div class="container">
-        <h2 class="game-cta-title" data-i18n="game.sliderbomb.cta">Ready to slide?</h2>
-        <div class="game-cta-buttons">
-          <a href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game"
-             data-i18n="game.sliderbomb.download.android">Download on Google Play</a>
-          <a href="https://apps.apple.com/app/id6822093176"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-game-outline"
-             data-i18n="game.sliderbomb.download.ios">Download on App Store</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-privacy">
-        <a href="/infectors3/privacy" data-i18n="footer.privacy.infectors3">Infectors 3volution — Privacy</a>
-        <a href="/squaremaze/privacy" data-i18n="footer.privacy.squaremaze">Square Maze — Privacy</a>
-        <a href="/maze/privacy"       data-i18n="footer.privacy.maze">Maze — Privacy</a>
-        <a href="/sliderbomb/privacy" data-i18n="footer.privacy.sliderbomb">SliderBomb — Privacy</a>
-      </div>
-      <div class="lang-toggle">
-        <button data-lang-btn="en">EN</button>
-        <button data-lang-btn="pt-br">PT</button>
-      </div>
-      <p class="footer-copy" data-i18n="footer.copyright">© 2026 Anderson Binário. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="/assets/js/i18n.js"></script>
-  <script src="/assets/js/main.js"></script>
+<body class="t-sliderbomb">
+<a class="skip" href="#main">Skip to content</a>
+<div class="lang-bar" id="lang-bar" lang="pt-BR" hidden><div class="w"><span>Este site também está em português.</span><a href="/pt-br/sliderbomb/">Ver em português</a><button type="button">Fechar</button></div></div>
+<nav class="nav"><div class="w"><a class="logo" href="/">Nuclear²</a><a href="/#games">Games</a><a href="/moonbound-village/">Devlog</a><a href="/#studio">Studio</a><a href="/pt-br/sliderbomb/" lang="pt-BR" hreflang="pt-BR">Português</a></div></nav>
+<main id="main">
+<section class="hero"><div class="w"><div>
+<h1>SliderBomb</h1>
+<p>You don't move the block: you place the bomb. The blast launches it, and the challenge is making every block stop in the right spot.</p>
+<ul class="facts"><li><b>11,540</b> levels</li><li><b>3</b> challenges a day</li><li>Plays offline</li></ul>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6822093176">Download on the App Store</a></div>
+</div><div class="stage"><img src="/assets/img/sliderbomb/prints/en/01-explosao.webp" width="342" height="721" alt="SliderBomb level 194, with a bomb going off and throwing two blocks" fetchpriority="high"></div></div></section>
+<section class="how"><div class="w">
+<section><h2>The bomb's strength is the distance</h2><p>The blast forms a cross. A strength 2 bomb reaches two squares and throws the block up to two squares. What you see on screen is what will happen.</p></section>
+<section><h2>Walls help, holes don't</h2><p>A block stops when it hits a wall or another block. It flies over holes, and only falls if it runs out of strength right on top of one.</p></section>
+<section><h2>One new thing at a time</h2><p>Ice, conveyors, springs, teleports, doors and buttons. Each one arrives with a guided demo before the levels start to play with it.</p></section>
+<section><h2>No timer, no lives</h2><p>Undo as many times as you like and play without an account. Getting it wrong is part of working it out.</p></section>
+</div></section>
+<section class="shots"><div class="w"><h2>Screenshots</h2></div>
+<ul class="strip" tabindex="0" aria-label="Screenshots">
+<li><img src="/assets/img/sliderbomb/prints/en/01-explosao.webp" width="342" height="721" alt="A bomb goes off and throws two blocks" loading="lazy"><span>A bomb goes off and throws two blocks</span></li>
+<li><img src="/assets/img/sliderbomb/prints/en/04-variados.webp" width="342" height="721" alt="Ice, conveyors and holes on the same board" loading="lazy"><span>Ice, conveyors and holes on the same board</span></li>
+<li><img src="/assets/img/sliderbomb/prints/en/05-bombas-do-mapa.webp" width="342" height="721" alt="Bombs that are already on the map" loading="lazy"><span>Bombs that are already on the map</span></li>
+<li><img src="/assets/img/sliderbomb/prints/en/03-demo.webp" width="342" height="721" alt="A guided demo introduces ice" loading="lazy"><span>A guided demo introduces ice</span></li>
+<li><img src="/assets/img/sliderbomb/prints/en/02-vitoria.webp" width="342" height="721" alt="A perfect win, in the fewest moves" loading="lazy"><span>A perfect win, in the fewest moves</span></li>
+<li><img src="/assets/img/sliderbomb/prints/en/06-carrossel.webp" width="342" height="721" alt="The home screen and its levels" loading="lazy"><span>The home screen and its levels</span></li>
+</ul><div class="w"></div></section>
+<section class="last"><div class="w"><h2>Ready to light the fuse?</h2><div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nuclear2.sliderbomb&amp;referrer=utm_source%3Dsite">Get it on Google Play</a><a class="btn alt" href="https://apps.apple.com/app/id6822093176">Download on the App Store</a></div></div></section>
+</main>
+<footer class="foot"><div class="w"><p>© 2026 Nuclear², by Anderson Binário</p><span>Privacy:</span><a href="/sliderbomb/privacy">SliderBomb</a><a href="/infectors3/privacy">Infectors 3volution</a><a href="/squaremaze/privacy">Square Maze</a></div></footer>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
