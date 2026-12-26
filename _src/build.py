@@ -16,6 +16,7 @@ LANGS = ("en", "pt")
 PREFIX = {"en": "", "pt": "/pt-br"}
 TAG = {"en": "en", "pt": "pt-BR"}
 LOCALE = {"en": "en_US", "pt": "pt_BR"}
+APPLE_DEV = "https://apps.apple.com/developer/id1484342978"
 PLAY = "https://play.google.com/store/apps/details?id=%s&amp;referrer=utm_source%%3Dsite"
 APPLE = "https://apps.apple.com/app/id%s"
 MONTHS = {
@@ -153,7 +154,7 @@ ORG = {
     "logo": SITE + "/assets/img/apple-touch-icon.png",
     "founder": {"@type": "Person", "name": "Anderson Binário",
                 "sameAs": ["https://github.com/AndersonBinario", "https://www.linkedin.com/in/andersonperes/"]},
-    "sameAs": ["https://play.google.com/store/apps/developer?id=Nuclear%C2%B2"],
+    "sameAs": ["https://play.google.com/store/apps/developer?id=Nuclear%C2%B2", APPLE_DEV],
 }
 
 
@@ -253,6 +254,12 @@ def figure(f, lang):
     raise ValueError(f["type"])
 
 
+def first_image(body):
+    """URL da primeira figura da entrada, ou None."""
+    f = next((b for b in body if "type" in b), None)
+    return f'{SITE}/assets/img/{f["src"] if f["type"] == "image" else f["items"][0]["src"]}' if f else None
+
+
 def devlog(lang):
     m, path = TEXT["moonbound"], "/moonbound-village/"
     entries, posts = "", []
@@ -261,7 +268,8 @@ def devlog(lang):
         entries += (f'<article class="entry" id="{x["date"]}"><div class="w"><time datetime="{x["date"]}">{day(x["date"], lang)}</time>'
                     f'<div><h2>{t(x["title"], lang)}</h2>\n{parts}</div></div></article>\n')
         posts.append({"@type": "BlogPosting", "headline": t(x["title"], lang), "datePublished": x["date"],
-                      "url": f'{SITE}{PREFIX[lang]}{path}#{x["date"]}', "inLanguage": TAG[lang], "author": {"@id": SITE + "/#org"}})
+                      "url": f'{SITE}{PREFIX[lang]}{path}#{x["date"]}', "inLanguage": TAG[lang], "author": {"@id": SITE + "/#org"}}
+                     | ({"image": image} if (image := first_image(x["body"])) else {}))
     body = f"""<header class="dhead">{img("moonbound/village-night.webp", t(m["night_alt"], lang), "scene px", False)}<div class="w"><h1>Moonbound Village</h1>
 <p>{t(m["intro"], lang)}</p></div></header>
 {entries}"""
