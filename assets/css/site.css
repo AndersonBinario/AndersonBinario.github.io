@@ -47,12 +47,12 @@ a{color:inherit}
 .t-sliderbomb{--bg:radial-gradient(60% 90% at 74% 50%,#1d62b5,transparent),var(--stone);--f:var(--gold)}
 .t-infectors3{--bg:var(--cell);--fg:var(--ink);--b:var(--ink);--c:#fff}
 .t-squaremaze{--bg:var(--ice);--fg:var(--ink);--b:var(--ink);--c:#fff}
-.t-moonbound{--b:var(--coral)}
+.t-wolven-ward{--b:var(--coral)}
 body.t-infectors3 .nav,body.t-squaremaze .nav{background:var(--bg);color:var(--ink)}
-body.t-moonbound{background:var(--plum)}
-body.t-moonbound .nav,body.t-moonbound .foot{background:#1c1138}
+body.t-wolven-ward{background:var(--plum)}
+body.t-wolven-ward .nav,body.t-wolven-ward .foot{background:#1c1138}
 
-/* Home: Moonbound e a dupla */
+/* Home: Wolven Ward e a dupla */
 .scene{display:block;width:100%;height:clamp(300px,45vw,640px);object-fit:cover;object-position:62% 50%}
 .moon{background:var(--plum)}
 .moon .w{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;padding-block:44px 60px}

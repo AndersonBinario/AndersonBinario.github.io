@@ -13,7 +13,7 @@
    "type": "compare",
    "items": [
     {
-     "src": "moonbound/top-down.webp",
+     "src": "wolven-ward/top-down.webp",
      "alt": {
       "en": "Old version, seen from above",
       "pt": "Versão antiga, vista de cima"
@@ -24,7 +24,7 @@
      }
     },
     {
-     "src": "moonbound/garden-noon.webp",
+     "src": "wolven-ward/garden-noon.webp",
      "alt": {
       "en": "New isometric version, with the house and the garden",
       "pt": "Versão nova, isométrica, com a casa e a horta"

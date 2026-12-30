@@ -61,8 +61,8 @@
     "pt": "Nuclear² | Jogos independentes de Anderson Binário"
    },
    "description": {
-    "en": "Games by Nuclear², an independent studio from Brazil: SliderBomb, Infectors 3volution, Square Maze and Moonbound Village, now in development.",
-    "pt": "Os jogos da Nuclear², estúdio independente do Brasil: SliderBomb, Infectors 3volution, Square Maze e Moonbound Village, em desenvolvimento."
+    "en": "Games by Nuclear², an independent studio from Brazil: SliderBomb, Infectors 3volution, Square Maze and Wolven Ward, now in development.",
+    "pt": "Os jogos da Nuclear², estúdio independente do Brasil: SliderBomb, Infectors 3volution, Square Maze e Wolven Ward, em desenvolvimento."
    }
   },
   "studio": {
@@ -71,8 +71,8 @@
     "pt": "Um estúdio independente do Brasil"
    },
    "text": {
-    "en": "Nuclear² is Anderson Binário's studio. It has released three free mobile games: one about bombs and blocks, one about cell strategy and an ice maze. The fourth, Moonbound Village, is in development.",
-    "pt": "A Nuclear² é o estúdio de Anderson Binário. Já lançou três jogos grátis para celular: um de bombas e blocos, um de estratégia com células e um labirinto de gelo. O quarto, Moonbound Village, está em desenvolvimento."
+    "en": "Nuclear² is Anderson Binário's studio. It has released three free mobile games: one about bombs and blocks, one about cell strategy and an ice maze. The fourth, Wolven Ward, is in development.",
+    "pt": "A Nuclear² é o estúdio de Anderson Binário. Já lançou três jogos grátis para celular: um de bombas e blocos, um de estratégia com células e um labirinto de gelo. O quarto, Wolven Ward, está em desenvolvimento."
    }
   }
  },
@@ -489,7 +489,7 @@
    }
   }
  },
- "moonbound": {
+ "wolven-ward": {
   "tag": {
    "en": "In development",
    "pt": "Em desenvolvimento"
@@ -497,17 +497,23 @@
   "meta": {
    "color": "#1c1138",
    "title": {
-    "en": "Moonbound Village devlog | Cozy werewolf RPG by Nuclear²",
-    "pt": "Diário de Moonbound Village | RPG aconchegante de lobisomens"
+    "en": "Wolven Ward devlog | Cozy werewolf RPG by Nuclear²",
+    "pt": "Diário de Wolven Ward | RPG aconchegante de lobisomens"
    },
    "description": {
-    "en": "The development diary of Moonbound Village, a cozy pixel art RPG by Nuclear² about werewolves, a farm and a sick forest. New screenshots every week.",
-    "pt": "Diário de Moonbound Village, RPG aconchegante em pixel art da Nuclear² sobre lobisomens, uma fazenda e uma floresta doente. Capturas novas toda semana."
+    "en": "The development diary of Wolven Ward, a cozy pixel art RPG by Nuclear² about werewolves, a farm and a sick forest. New screenshots every week.",
+    "pt": "Diário de Wolven Ward, RPG aconchegante em pixel art da Nuclear² sobre lobisomens, uma fazenda e uma floresta doente. Capturas novas toda semana."
    }
   },
   "card": {
    "en": "Look after your farm, help a werewolf village grow and face the corruption that took over the forest. A cozy RPG in pixel art.",
    "pt": "Cuide da sua fazenda, ajude uma vila de lobisomens a crescer e enfrente a corrupção que tomou a floresta. Um RPG aconchegante em pixel art."
+  },
+  "site": "https://wolvenward.com/",
+  "updated": "2026-12-30",
+  "official": {
+   "en": "Official site",
+   "pt": "Site oficial"
   },
   "read": {
    "en": "Read the devlog",

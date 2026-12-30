@@ -7,7 +7,7 @@ As páginas são geradas. Não edite os `index.html` à mão: mude a fonte e ger
 | O que mudar | Onde |
 |---|---|
 | Textos, links de loja e capturas | `_src/content.json` |
-| Diário do Moonbound Village | um arquivo por entrada em `_src/devlog/AAAA-MM-DD.json` |
+| Diário do Wolven Ward | um arquivo por entrada em `_src/devlog/AAAA-MM-DD.json` |
 | Estrutura das páginas, menu, rodapé e dados para buscadores | `_src/build.py` |
 | Visual | `assets/css/site.css` |
 | Imagens de compartilhamento | `_src/og.html?g=<jogo>`, capturada em 1200×630 para `assets/img/og/` |

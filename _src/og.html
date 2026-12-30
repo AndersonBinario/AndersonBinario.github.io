@@ -17,6 +17,6 @@ const G={sliderbomb:['SliderBomb',A+'sliderbomb/prints/en/01-explosao.webp',''],
 const icons=[['infectors3',250,640,52,-6],['squaremaze',235,636,344,5],['sliderbomb',265,902,184,4]].map(([n,w,x,y,r])=>`<img class="i" src="${A+n}/icon.png" style="width:${w}px;left:${x}px;top:${y}px;transform:rotate(${r}deg)">`).join('');
 document.body.className='t-'+(g.startsWith('home')?'sliderbomb':g);
 document.body.innerHTML=G[g]?`<div class="t"><h1>${G[g][0]}</h1></div><small>Nuclear²</small><img class="ph ${G[g][2]}" src="${G[g][1]}">`
-:g==='moonbound'?`<img class="bg px" src="${A}moonbound/village-dusk.webp"><div class="band"><h1>Moonbound Village</h1><b>Nuclear²</b></div>`
+:g==='wolven-ward'?`<img class="bg px" src="${A}wolven-ward/village-dusk.webp"><div class="band"><h1>Wolven Ward</h1><b>Nuclear²</b></div>`
 :`<div class="t"><h1 style="font-size:124px">Nuclear²</h1><p>${g==='home-pt'?'Jogos independentes<br>para Android e iOS':'Indie mobile games<br>for Android &amp; iOS'}</p></div>${icons}`;
 </script>
