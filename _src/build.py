@@ -79,7 +79,7 @@ def stores(game, lang, short=False):
 def nav(lang, path, bilingual=True):
     other = "pt" if lang == "en" else "en"
     p = PREFIX[lang]
-    here = ' aria-current="page"' if path == "/moonbound-village/" else ""
+    here = ' aria-current="page"' if path == "/wolven-ward/" else ""
     switch = (f'<a href="{PREFIX[other]}{path}" lang="{TAG[other]}" hreflang="{TAG[other]}">{UI["name"][other]}</a>'
               if bilingual else "")
     bar = ""
@@ -88,7 +88,7 @@ def nav(lang, path, bilingual=True):
                f'<a href="/pt-br{path}">Ver em português</a><button type="button">Fechar</button></div></div>\n')
     return (f'{bar}<nav class="nav"><div class="w"><a class="logo" href="{p}/">Nuclear²</a>'
             f'<a href="{p}/#games">{t(UI["games"], lang)}</a>'
-            f'<a href="{p}/moonbound-village/"{here}>{t(UI["devlog"], lang)}</a>'
+            f'<a href="{p}/wolven-ward/"{here}>{t(UI["devlog"], lang)}</a>'
             f'<a href="{p}/#studio">{t(UI["studio"], lang)}</a>{switch}</div></nav>')
 
 
@@ -178,7 +178,7 @@ def stage(game, lang, lazy=False):
 
 def home(lang):
     h, p = TEXT["home"], PREFIX[lang]
-    sb, mb = GAMES["sliderbomb"], TEXT["moonbound"]
+    sb, mb = GAMES["sliderbomb"], TEXT["wolven-ward"]
     halves = ""
     for g in ("infectors3", "squaremaze"):
         G = GAMES[g]
@@ -195,9 +195,9 @@ def home(lang):
 {stores("sliderbomb", lang)}
 <p class="more"><a href="{p}/sliderbomb/">{t(UI["about_game"], lang)} SliderBomb</a></p>
 </div>{stage("sliderbomb", lang)}</div></section>
-<section class="moon t-moonbound">{img("moonbound/village-dusk.webp", t(mb["dusk_alt"], lang), "scene px")}
-<div class="w"><div><span class="tag">{t(mb["tag"], lang)}</span><h2>Moonbound Village</h2></div>
-<div><p>{t(mb["card"], lang)}</p><div class="row"><a class="btn" href="{p}/moonbound-village/">{t(mb["read"], lang)}</a></div></div></div></section>
+<section class="moon t-wolven-ward">{img("wolven-ward/village-dusk.webp", t(mb["dusk_alt"], lang), "scene px")}
+<div class="w"><div><span class="tag">{t(mb["tag"], lang)}</span><h2>Wolven Ward</h2></div>
+<div><p>{t(mb["card"], lang)}</p><div class="row"><a class="btn" href="{p}/wolven-ward/">{t(mb["read"], lang)}</a><a class="btn alt" href="{mb["site"]}">{t(mb["official"], lang)}</a></div></div></div></section>
 <section class="duo">
 {halves}</section>
 <section class="studio" id="studio"><div class="w">{img("avatar.webp", "Anderson Binário").replace('width="300" height="300"', 'width="150" height="150"')}<div><h2 id="about">{t(st["title"], lang)}</h2>
@@ -261,7 +261,7 @@ def first_image(body):
 
 
 def devlog(lang):
-    m, path = TEXT["moonbound"], "/moonbound-village/"
+    m, path = TEXT["wolven-ward"], "/wolven-ward/"
     entries, posts = "", []
     for x in DEVLOG:
         parts = "\n".join(f"<p>{t(b, lang)}</p>" if "type" not in b else figure(b, lang) for b in x["body"])
@@ -270,14 +270,14 @@ def devlog(lang):
         posts.append({"@type": "BlogPosting", "headline": t(x["title"], lang), "datePublished": x["date"],
                       "url": f'{SITE}{PREFIX[lang]}{path}#{x["date"]}', "inLanguage": TAG[lang], "author": {"@id": SITE + "/#org"}}
                      | ({"image": image} if (image := first_image(x["body"])) else {}))
-    body = f"""<header class="dhead">{img("moonbound/village-night.webp", t(m["night_alt"], lang), "scene px", False)}<div class="w"><h1>Moonbound Village</h1>
-<p>{t(m["intro"], lang)}</p></div></header>
+    body = f"""<header class="dhead">{img("wolven-ward/village-night.webp", t(m["night_alt"], lang), "scene px", False)}<div class="w"><h1>Wolven Ward</h1>
+<p>{t(m["intro"], lang)}</p><div class="row"><a class="btn" href="{m["site"]}">{t(m["official"], lang)}</a></div></div></header>
 {entries}"""
-    data = [ORG, {"@type": "VideoGame", "@id": SITE + path + "#game", "name": "Moonbound Village", "description": t(m["meta"]["description"], lang),
-                  "url": SITE + PREFIX[lang] + path, "image": SITE + "/assets/img/og/moonbound-village.jpg", "publisher": {"@id": SITE + "/#org"}},
+    data = [ORG, {"@type": "VideoGame", "@id": SITE + path + "#game", "name": "Wolven Ward", "description": t(m["meta"]["description"], lang),
+                  "url": SITE + PREFIX[lang] + path, "image": SITE + "/assets/img/og/wolven-ward.jpg", "publisher": {"@id": SITE + "/#org"}, "sameAs": [m["site"]]},
             {"@type": "Blog", "name": t(m["meta"]["title"], lang), "about": {"@id": SITE + path + "#game"}, "blogPost": posts},
-            crumbs(lang, "Moonbound Village", path)]
-    page(lang, path, "moonbound", m["meta"], "moonbound-village.jpg", body, data)
+            crumbs(lang, "Wolven Ward", path)]
+    page(lang, path, "wolven-ward", m["meta"], "wolven-ward.jpg", body, data)
 
 
 def plain(title, main, lang="en", head=""):
@@ -312,11 +312,30 @@ def privacy(slug):
 
 def not_found():
     tiles = lambda p: "".join(f'<a class="btn" href="{p}/{s}/">{n}</a>' for s, n in (
-        ("sliderbomb", "SliderBomb"), ("moonbound-village", "Moonbound Village"), ("infectors3", "Infectors 3volution"), ("squaremaze", "Square Maze")))
+        ("sliderbomb", "SliderBomb"), ("wolven-ward", "Wolven Ward"), ("infectors3", "Infectors 3volution"), ("squaremaze", "Square Maze")))
     out["404.html"] = plain("Page not found | Nuclear²", f"""<main class="text" id="main"><div class="w">
 <h1>This page doesn't exist</h1><p>The link may be old. Go to the <a href="/">home page</a> or pick a game:</p><div class="row">{tiles("")}</div>
 <section lang="pt-BR"><h2>Esta página não existe</h2><p>O link pode ser antigo. Vá para a <a href="/pt-br/">página inicial</a> ou escolha um jogo:</p><div class="row">{tiles("/pt-br")}</div></section>
 </div></main>""")
+
+
+def moved(old, new):
+    """Página no endereço antigo que leva ao novo. O GitHub Pages não tem 301; o Google lê o refresh de 0 s como mudança definitiva."""
+    for lang in LANGS:
+        to = PREFIX[lang] + new
+        name = t(TEXT["wolven-ward"]["meta"]["title"], lang)
+        out[(PREFIX[lang] + old + "index.html").lstrip("/")] = f"""<!DOCTYPE html>
+<html lang="{TAG[lang]}">
+<head>
+<meta charset="UTF-8">
+<title>{e(name)}</title>
+<link rel="canonical" href="{SITE}{to}">
+<script>location.replace("{to}" + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0; url={to}">
+</head>
+<body><a href="{to}">{e(name)}</a></body>
+</html>
+"""
 
 
 def sitemap(paths):
@@ -324,7 +343,7 @@ def sitemap(paths):
     for path in paths:
         alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}{PREFIX[l]}{path}"/>\n'
                        for h, l in (("en", "en"), ("pt-BR", "pt"), ("x-default", "en")))
-        mod = f"    <lastmod>{DEVLOG[0]['date']}</lastmod>\n" if path == "/moonbound-village/" else ""
+        mod = f"    <lastmod>{max(DEVLOG[0]['date'], TEXT['wolven-ward']['updated'])}</lastmod>\n" if path == "/wolven-ward/" else ""
         for lang in LANGS:
             rows += f"  <url>\n    <loc>{SITE}{PREFIX[lang]}{path}</loc>\n{mod}{alts}  </url>\n"
     out["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -339,7 +358,8 @@ for lang in LANGS:
 for slug in ("sliderbomb", "infectors3", "squaremaze", "maze"):
     privacy(slug)
 not_found()
-sitemap(["/"] + [f"/{g}/" for g in GAMES] + ["/moonbound-village/"])
+moved("/moonbound-village/", "/wolven-ward/")
+sitemap(["/"] + [f"/{g}/" for g in GAMES] + ["/wolven-ward/"])
 
 stale = []
 for name, text in out.items():

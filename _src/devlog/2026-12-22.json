@@ -21,7 +21,7 @@
    },
    "items": [
     {
-     "src": "moonbound/village-morning.webp",
+     "src": "wolven-ward/village-morning.webp",
      "label": {
       "en": "Morning",
       "pt": "Manhã"
@@ -32,7 +32,7 @@
      }
     },
     {
-     "src": "moonbound/village-noon.webp",
+     "src": "wolven-ward/village-noon.webp",
      "label": {
       "en": "Noon",
       "pt": "Meio-dia"
@@ -43,7 +43,7 @@
      }
     },
     {
-     "src": "moonbound/village-dusk.webp",
+     "src": "wolven-ward/village-dusk.webp",
      "label": {
       "en": "Dusk",
       "pt": "Entardecer"
@@ -54,7 +54,7 @@
      }
     },
     {
-     "src": "moonbound/village-night.webp",
+     "src": "wolven-ward/village-night.webp",
      "label": {
       "en": "Night",
       "pt": "Noite"
